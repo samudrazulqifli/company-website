@@ -1,0 +1,67 @@
+export const projectData: Project[] = [
+  {
+    id: "p01",
+    title: "Pembangunan Gedung Kantor Pusat BUMN",
+    status: "Finished",
+    imageUrl: "https://placehold.co/600x400/1e40af/ffffff?text=Proyek+Selesai",
+    shortDescription: "Pembangunan gedung perkantoran 25 lantai dengan konsep modern-minimalis di pusat kota Jakarta.",
+    longDescription:
+      "Proyek ini meliputi perencanaan arsitektur, konstruksi sipil, instalasi MEP (Mechanical, Electrical, Plumbing), hingga finishing interior. Kami berhasil menyelesaikan proyek 2 minggu lebih cepat dari jadwal dengan tetap menjaga standar kualitas dan keselamatan kerja tertinggi. Gedung ini kini menjadi salah satu ikon baru di kawasan bisnis Jakarta.",
+    startDate: "Januari 2022",
+    endDate: "Desember 2023",
+    client: "Kementerian BUMN",
+    services: ["Konstruksi Sipil", "Manajemen Proyek", "Desain Arsitektur"],
+  },
+  {
+    id: "p02",
+    title: "Instalasi Jaringan Fiber Optik Nasional",
+    status: "Ongoing",
+    imageUrl: "https://placehold.co/600x400/f59e0b/ffffff?text=Proyek+Berjalan",
+    shortDescription: "Pengadaan dan instalasi kabel fiber optik sepanjang 5.000 KM yang menghubungkan kota-kota besar di Pulau Jawa.",
+    longDescription:
+      "Sebagai bagian dari proyek strategis nasional, kami bertanggung jawab atas pengadaan material berkualitas tinggi dan pengerjaan instalasi yang presisi. Tim kami bekerja di berbagai medan, memastikan konektivitas internet berkecepatan tinggi dapat segera dinikmati oleh masyarakat luas. Progres saat ini mencapai 75% dan diperkirakan selesai sesuai target.",
+    startDate: "Maret 2023",
+    endDate: "Juni 2025",
+    client: "Perusahaan Telekomunikasi Terkemuka",
+    services: ["Pengadaan Barang", "Instalasi Jaringan", "Manajemen Logistik"],
+  },
+  {
+    id: "p03",
+    title: "Revitalisasi Kawasan Industri Terpadu",
+    status: "Upcoming",
+    imageUrl: "https://placehold.co/600x400/16a34a/ffffff?text=Proyek+Akan+Datang",
+    shortDescription: "Proyek revitalisasi infrastruktur jalan, drainase, dan fasilitas umum di kawasan industri seluas 500 hektar.",
+    longDescription:
+      "Proyek ini bertujuan untuk meningkatkan daya saing kawasan industri dengan memodernisasi infrastruktur pendukung. Lingkup pekerjaan kami mencakup perbaikan jalan utama, pembangunan sistem drainase terpadu, serta pengadaan fasilitas pengolahan limbah. Tahap perencanaan dan pengadaan sedang berlangsung.",
+    startDate: "November 2025",
+    endDate: "Desember 2027",
+    client: "Pemerintah Daerah",
+    services: ["Pengadaan Infrastruktur", "Pekerjaan Sipil", "Konsultasi Lingkungan"],
+  },
+  {
+    id: "p04",
+    title: "Pengadaan Armada Bus Listrik TransJakarta",
+    status: "Finished",
+    imageUrl: "https://placehold.co/600x400/1e40af/ffffff?text=Proyek+Selesai",
+    shortDescription: "Menyediakan 100 unit bus listrik modern untuk mendukung program transportasi ramah lingkungan di DKI Jakarta.",
+    longDescription:
+      "Kami memenangkan tender untuk pengadaan 100 unit bus listrik, termasuk penyediaan stasiun pengisian daya dan pelatihan bagi para operator. Proyek ini merupakan komitmen kami dalam mendukung transisi energi bersih di sektor transportasi publik. Semua unit telah diserahterimakan dan beroperasi penuh.",
+    startDate: "Februari 2023",
+    endDate: "Oktober 2023",
+    client: "Dinas Perhubungan DKI Jakarta",
+    services: ["Pengadaan Barang", "Manajemen Rantai Pasok", "Pelatihan & Dukungan Teknis"],
+  },
+  {
+    id: "p05",
+    title: "Pembangunan Jembatan Antar Pulau",
+    status: "Ongoing",
+    imageUrl: "https://placehold.co/600x400/f59e0b/ffffff?text=Proyek+Berjalan",
+    shortDescription: "Konstruksi jembatan gantung sepanjang 1.2 KM yang akan menjadi penghubung vital ekonomi regional.",
+    longDescription:
+      "Proyek ini merupakan salah satu proyek infrastruktur paling ambisius di wilayah ini. Kami menggunakan teknologi konstruksi termutakhir untuk memastikan kekuatan dan ketahanan jembatan terhadap kondisi cuaca ekstrem. Pekerjaan pondasi dan pilar utama telah selesai, kini memasuki tahap pemasangan struktur baja.",
+    startDate: "Juli 2022",
+    endDate: "Agustus 2025",
+    client: "Kementerian PUPR",
+    services: ["Konstruksi Berat", "Rekayasa Struktur", "Manajemen Proyek"],
+  },
+];
