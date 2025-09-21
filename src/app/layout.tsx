@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="bg-gray-50 min-h-screen flex flex-col font-sans">
+    <html>
+      <body  className={`${geistSans.variable} ${geistMono.variable} bg-gray-50 min-h-screen flex flex-col font-sans`}>
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />

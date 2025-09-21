@@ -31,7 +31,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
           <h3 className="text-xl font-bold text-gray-800 mb-2">
             {project.title}
           </h3>
-          <p className="text-gray-600 text-sm">{project.shortDescription}</p>
+          <p className="text-gray-600 text-sm line-clamp-2">{project.shortDescription}</p>
           <div className="mt-4 text-blue-600 font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
             Lihat Detail &rarr;
           </div>
